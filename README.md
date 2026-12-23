@@ -25,19 +25,3 @@ Response:
 ```
 "{\"environment\":\"test\",\"clientKey\":\"test_0123456789\"}"
 ```
-
-### Abort 3DS2
-
-Aborts the 3DS2 if the client fails the 3DS check or they cancel themselves:
-
-```
-/rest/V1/adyen/threeDSAbort
-```
-
-Payload:
-
-```
-{
-    "orderId": 12345
-}
-```
